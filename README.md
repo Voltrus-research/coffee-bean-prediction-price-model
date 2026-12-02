@@ -18,3 +18,11 @@ Data used in the process of making prediction model includes:
 - Baltic Dry Index for dry-bulk shipping
 - World Bank commodity Pink Sheet freight-rate series
 
+#install dependencies:
+
+
+#download data:
+
+
+#clean data: 
+
