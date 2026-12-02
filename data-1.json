@@ -1,0 +1,480 @@
+
+{
+  "target_variables": [
+    {
+      "parameter_name": "coffee_arabica_price_usd_kg",
+      "description": "World Arabica coffee price in USD per kg",
+      "frequency": "monthly",
+      "data_link": "https://thedocs.worldbank.org/en/doc/5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "parameter_name": "coffee_robusta_price_usd_kg",
+      "description": "World Robusta coffee price in USD per kg",
+      "frequency": "monthly",
+      "data_link": "https://thedocs.worldbank.org/en/doc/5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "parameter_name": "ico_composite_price_us_cents_lb",
+      "description": "ICO Composite Indicator Price (I-CIP)",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://ico.org/resources/public-market-information/"
+    },
+    {
+      "parameter_name": "ico_brazilian_naturals_price",
+      "description": "ICO Brazilian Naturals indicator price",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://ico.org/resources/public-market-information/"
+    },
+    {
+      "parameter_name": "ico_colombian_milds_price",
+      "description": "ICO Colombian Milds indicator price",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://ico.org/resources/public-market-information/"
+    }
+  ],
+  "weather_features": [
+    {
+      "parameter_name": "brazil_temp_mean_c",
+      "description": "Monthly mean 2 m air temperature in Brazilian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "brazil_temp_max_c",
+      "description": "Monthly maximum 2 m air temperature in Brazilian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "brazil_temp_min_c",
+      "description": "Monthly minimum 2 m air temperature in Brazilian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "brazil_relative_humidity_pct",
+      "description": "Monthly mean 2 m relative humidity in Brazilian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "brazil_precip_mm",
+      "description": "Monthly total precipitation in Brazilian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "brazil_soil_moisture",
+      "description": "Monthly mean volumetric soil moisture in Brazilian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "colombia_temp_mean_c",
+      "description": "Monthly mean 2 m air temperature in Colombian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "colombia_temp_max_c",
+      "description": "Monthly maximum 2 m air temperature in Colombian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "colombia_temp_min_c",
+      "description": "Monthly minimum 2 m air temperature in Colombian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "colombia_relative_humidity_pct",
+      "description": "Monthly mean 2 m relative humidity in Colombian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "colombia_precip_mm",
+      "description": "Monthly total precipitation in Colombian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "colombia_soil_moisture",
+      "description": "Monthly mean volumetric soil moisture in Colombian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "ethiopia_temp_mean_c",
+      "description": "Monthly mean 2 m air temperature in Ethiopian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "ethiopia_temp_max_c",
+      "description": "Monthly maximum 2 m air temperature in Ethiopian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "ethiopia_temp_min_c",
+      "description": "Monthly minimum 2 m air temperature in Ethiopian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "ethiopia_relative_humidity_pct",
+      "description": "Monthly mean 2 m relative humidity in Ethiopian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "ethiopia_precip_mm",
+      "description": "Monthly total precipitation in Ethiopian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "ethiopia_soil_moisture",
+      "description": "Monthly mean volumetric soil moisture in Ethiopian coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "kenya_temp_mean_c",
+      "description": "Monthly mean 2 m air temperature in Kenyan coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "kenya_temp_max_c",
+      "description": "Monthly maximum 2 m air temperature in Kenyan coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "kenya_temp_min_c",
+      "description": "Monthly minimum 2 m air temperature in Kenyan coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "kenya_relative_humidity_pct",
+      "description": "Monthly mean 2 m relative humidity in Kenyan coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "kenya_precip_mm",
+      "description": "Monthly total precipitation in Kenyan coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    },
+    {
+      "parameter_name": "kenya_soil_moisture",
+      "description": "Monthly mean volumetric soil moisture in Kenyan coffee-growing regions",
+      "frequency": "monthly",
+      "data_link": "https://cds.climate.copernicus.eu/"
+    }
+  ],
+  "supply_features": [
+    {
+      "parameter_name": "brazil_coffee_production_1000_bags",
+      "description": "Brazil coffee production in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "colombia_coffee_production_1000_bags",
+      "description": "Colombia coffee production in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "ethiopia_coffee_production_1000_bags",
+      "description": "Ethiopia coffee production in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "kenya_coffee_production_1000_bags",
+      "description": "Kenya coffee production in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "brazil_coffee_exports_1000_bags",
+      "description": "Brazil coffee exports in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "colombia_coffee_exports_1000_bags",
+      "description": "Colombia coffee exports in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "ethiopia_coffee_exports_1000_bags",
+      "description": "Ethiopia coffee exports in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "kenya_coffee_exports_1000_bags",
+      "description": "Kenya coffee exports in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "brazil_ending_stocks_1000_bags",
+      "description": "Brazil ending coffee stocks in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "colombia_ending_stocks_1000_bags",
+      "description": "Colombia ending coffee stocks in thousands of 60-kg bags",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/"
+    },
+    {
+      "parameter_name": "world_coffee_production_tonnes",
+      "description": "Global green coffee bean production in tonnes",
+      "frequency": "annual",
+      "data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+    },
+    {
+      "parameter_name": "brazil_coffee_production_tonnes",
+      "description": "Brazil green coffee bean production in tonnes",
+      "frequency": "annual",
+      "data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+    },
+    {
+      "parameter_name": "colombia_coffee_production_tonnes",
+      "description": "Colombia green coffee bean production in tonnes",
+      "frequency": "annual",
+      "data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+    },
+    {
+      "parameter_name": "ethiopia_coffee_production_tonnes",
+      "description": "Ethiopia green coffee bean production in tonnes",
+      "frequency": "annual",
+      "data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+    },
+    {
+      "parameter_name": "kenya_coffee_production_tonnes",
+      "description": "Kenya green coffee bean production in tonnes",
+      "frequency": "annual",
+      "data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+    }
+  ],
+  "consumption_features": [
+    {
+      "parameter_name": "world_coffee_consumption_1000_bags",
+      "description": "World coffee consumption",
+      "frequency": "monthly_or_annual",
+      "data_link": "https://data.ico.org/"
+    },
+    {
+      "parameter_name": "brazil_domestic_consumption_1000_bags",
+      "description": "Brazil domestic coffee consumption",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/reportHandler.ashx?reportId=2620&templateId=8&format=csv&fileName=Coffee_Summary,_Continued"
+    },
+    {
+      "parameter_name": "colombia_domestic_consumption_1000_bags",
+      "description": "Colombia domestic coffee consumption",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/reportHandler.ashx?reportId=2620&templateId=8&format=csv&fileName=Coffee_Summary,_Continued"
+    },
+    {
+      "parameter_name": "ethiopia_domestic_consumption_1000_bags",
+      "description": "Ethiopia domestic coffee consumption",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/reportHandler.ashx?reportId=2620&templateId=8&format=csv&fileName=Coffee_Summary,_Continued"
+    },
+    {
+      "parameter_name": "kenya_domestic_consumption_1000_bags",
+      "description": "Kenya domestic coffee consumption",
+      "frequency": "marketing_year",
+      "data_link": "https://apps.fas.usda.gov/psdonline/reportHandler.ashx?reportId=2620&templateId=8&format=csv&fileName=Coffee_Summary,_Continued"
+    }
+  ],
+  "macro_and_financial_features": [
+    {
+      "parameter_name": "usd_index_dxy",
+      "description": "ICE U.S. Dollar Index",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://www.marketwatch.com/investing/index/dxy/download-data"
+    },
+    {
+      "parameter_name": "us_fed_funds_rate_pct",
+      "description": "U.S. federal funds rate",
+      "frequency": "monthly",
+      "data_link": "https://fred.stlouisfed.org/series/FEDFUNDS"
+    },
+    {
+      "parameter_name": "brazil_policy_rate_pct",
+      "description": "Brazil Selic policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bcb.gov.br/en/financialstability/selicrate"
+    },
+    {
+      "parameter_name": "colombia_policy_rate_pct",
+      "description": "Colombia Banco de la República policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.banrep.gov.co/en"
+    },
+    {
+      "parameter_name": "kenya_policy_rate_pct",
+      "description": "Kenya Central Bank policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.centralbank.go.ke/"
+    },
+    {
+      "parameter_name": "ethiopia_policy_rate_pct",
+      "description": "Ethiopia National Bank policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.nbe.gov.et/"
+    },
+    {
+      "parameter_name": "brazil_usd_exchange_rate",
+      "description": "Brazilian real to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXBZUS"
+    },
+    {
+      "parameter_name": "colombia_usd_exchange_rate",
+      "description": "Colombian peso to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXCOUS"
+    },
+    {
+      "parameter_name": "kenya_usd_exchange_rate",
+      "description": "Kenyan shilling to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXKOUS"
+    },
+    {
+      "parameter_name": "ethiopia_usd_exchange_rate",
+      "description": "Ethiopian birr to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXETUS"
+    }
+  ],
+  "transport_features": [
+    {
+      "parameter_name": "world_container_freight_index",
+      "description": "Drewry World Container Index",
+      "frequency": "weekly_or_monthly",
+      "data_link": "https://www.drewry.co.uk/research-products/maritime-research-advisory/world-container-index-assessed-by-drewry"
+    },
+    {
+      "parameter_name": "baltic_dry_index",
+      "description": "Baltic Dry Index for dry-bulk shipping costs",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://www.balticexchange.com/"
+    },
+    {
+      "parameter_name": "world_port_calls",
+      "description": "Global or country-level port calls",
+      "frequency": "quarterly_or_annual",
+      "data_link": "https://data360.worldbank.org/en/dataset/UNCTAD_MT"
+    },
+    {
+      "parameter_name": "port_waiting_time_days",
+      "description": "Average vessel waiting time in port",
+      "frequency": "quarterly_or_annual",
+      "data_link": "https://data360.worldbank.org/en/dataset/UNCTAD_MT"
+    }
+  ],
+  "optional_company_features": [
+    {
+      "parameter_name": "company_revenue_usd_m",
+      "description": "Revenue of a specific coffee manufacturer",
+      "frequency": "quarterly_or_annual",
+      "data_link": "Use the investor-relations page or SEC filings of the selected company"
+    },
+    {
+      "parameter_name": "company_gross_margin_pct",
+      "description": "Gross margin of a specific coffee manufacturer",
+      "frequency": "quarterly_or_annual",
+      "data_link": "Use the investor-relations page or SEC filings of the selected company"
+    },
+    {
+      "parameter_name": "company_coffee_inventory_usd_m",
+      "description": "Coffee or raw-material inventory of a specific coffee manufacturer",
+      "frequency": "quarterly_or_annual",
+      "data_link": "Use the investor-relations page or SEC filings of the selected company"
+    }
+  ],
+  "recommended_derived_features": [
+    {
+      "parameter_name": "coffee_price_lag_1m",
+      "description": "Coffee price lagged by one month"
+    },
+    {
+      "parameter_name": "coffee_price_lag_3m",
+      "description": "Coffee price lagged by three months"
+    },
+    {
+      "parameter_name": "coffee_price_lag_6m",
+      "description": "Coffee price lagged by six months"
+    },
+    {
+      "parameter_name": "coffee_price_lag_12m",
+      "description": "Coffee price lagged by twelve months"
+    },
+    {
+      "parameter_name": "temp_anomaly_3m",
+      "description": "Three-month rolling temperature anomaly versus 1991-2020 baseline"
+    },
+    {
+      "parameter_name": "humidity_anomaly_3m",
+      "description": "Three-month rolling humidity anomaly versus 1991-2020 baseline"
+    },
+    {
+      "parameter_name": "precipitation_anomaly_3m",
+      "description": "Three-month rolling precipitation anomaly versus 1991-2020 baseline"
+    },
+    {
+      "parameter_name": "production_yoy_change",
+      "description": "Year-over-year percentage change in coffee production"
+    },
+    {
+      "parameter_name": "production_vs_5yr_avg",
+      "description": "Production divided by its five-year average"
+    },
+    {
+      "parameter_name": "export_yoy_change",
+      "description": "Year-over-year percentage change in coffee exports"
+    },
+    {
+      "parameter_name": "stock_to_use_ratio",
+      "description": "Ending stocks divided by domestic consumption or total use"
+    },
+    {
+      "parameter_name": "world_consumption_yoy_change",
+      "description": "Year-over-year percentage change in world coffee consumption"
+    },
+    {
+      "parameter_name": "supply_demand_balance",
+      "description": "World production minus world consumption"
+    },
+    {
+      "parameter_name": "dxy_lag_1m",
+      "description": "U.S. Dollar Index lagged by one month"
+    },
+    {
+      "parameter_name": "freight_index_lag_1m",
+      "description": "Container or dry-bulk freight index lagged by one month"
+    },
+    {
+      "parameter_name": "policy_rate_lag_1m",
+      "description": "Producer-country policy rate lagged by one month"
+    }
+  ]
+}
+
