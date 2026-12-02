@@ -1,0 +1,716 @@
+Second JSON with Vietnam, Indonesia, Colombia, Honduras, Uganda, Peru, India, Car, Guatemala, Guinea, Mexico, Laos, Nicaragua, China
+
+json
+{
+  "countries": [
+    "Vietnam",
+    "Indonesia",
+    "Colombia",
+    "Honduras",
+    "Uganda",
+    "Peru",
+    "India",
+    "Central_African_Republic",
+    "Guatemala",
+    "Guinea",
+    "Mexico",
+    "Laos",
+    "Nicaragua",
+    "China"
+  ],
+  "target_variables": [
+    {
+      "parameter_name": "coffee_arabica_price_usd_kg",
+      "description": "World Arabica coffee price in USD per kg",
+      "frequency": "monthly",
+      "data_link": "https://thedocs.worldbank.org/en/doc/5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "parameter_name": "coffee_robusta_price_usd_kg",
+      "description": "World Robusta coffee price in USD per kg",
+      "frequency": "monthly",
+      "data_link": "https://thedocs.worldbank.org/en/doc/5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx"
+    },
+    {
+      "parameter_name": "ico_composite_price_us_cents_lb",
+      "description": "ICO Composite Indicator Price (I-CIP)",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://ico.org/resources/public-market-information/"
+    }
+  ],
+  "weather_features": {
+    "data_source": "ERA5-Land via Copernicus Climate Data Store",
+    "base_data_link": "https://cds.climate.copernicus.eu/",
+    "recommended_variables": [
+      "2m_temperature",
+      "2m_dewpoint_temperature",
+      "2m_relative_humidity",
+      "total_precipitation",
+      "volumetric_soil_water_layer_1",
+      "surface_solar_radiation_downwards"
+    ],
+    "countries": [
+      {
+        "country": "Vietnam",
+        "coffee_regions": ["Central Highlands", "Dak Lak", "Lam Dong", "Gia Lai", "Dak Nong"],
+        "parameter_prefix": "vietnam",
+        "parameters": [
+          "vietnam_temp_mean_c",
+          "vietnam_temp_max_c",
+          "vietnam_temp_min_c",
+          "vietnam_relative_humidity_pct",
+          "vietnam_precip_mm",
+          "vietnam_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Indonesia",
+        "coffee_regions": ["Sumatra", "Java", "Sulawesi", "Bali"],
+        "parameter_prefix": "indonesia",
+        "parameters": [
+          "indonesia_temp_mean_c",
+          "indonesia_temp_max_c",
+          "indonesia_temp_min_c",
+          "indonesia_relative_humidity_pct",
+          "indonesia_precip_mm",
+          "indonesia_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Colombia",
+        "coffee_regions": ["Antioquia", "Caldas", "Risaralda", "Quindio", "Huila"],
+        "parameter_prefix": "colombia",
+        "parameters": [
+          "colombia_temp_mean_c",
+          "colombia_temp_max_c",
+          "colombia_temp_min_c",
+          "colombia_relative_humidity_pct",
+          "colombia_precip_mm",
+          "colombia_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Honduras",
+        "coffee_regions": ["Copan", "Ocotepeque", "Santa Barbara", "El Paraiso"],
+        "parameter_prefix": "honduras",
+        "parameters": [
+          "honduras_temp_mean_c",
+          "honduras_temp_max_c",
+          "honduras_temp_min_c",
+          "honduras_relative_humidity_pct",
+          "honduras_precip_mm",
+          "honduras_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Uganda",
+        "coffee_regions": ["Central Region", "Eastern Region", "Western Region", "Bugisu"],
+        "parameter_prefix": "uganda",
+        "parameters": [
+          "uganda_temp_mean_c",
+          "uganda_temp_max_c",
+          "uganda_temp_min_c",
+          "uganda_relative_humidity_pct",
+          "uganda_precip_mm",
+          "uganda_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Peru",
+        "coffee_regions": ["Cajamarca", "Amazonas", "San Martin", "Junin", "Cusco"],
+        "parameter_prefix": "peru",
+        "parameters": [
+          "peru_temp_mean_c",
+          "peru_temp_max_c",
+          "peru_temp_min_c",
+          "peru_relative_humidity_pct",
+          "peru_precip_mm",
+          "peru_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "India",
+        "coffee_regions": ["Karnataka", "Kerala", "Tamil Nadu"],
+        "parameter_prefix": "india",
+        "parameters": [
+          "india_temp_mean_c",
+          "india_temp_max_c",
+          "india_temp_min_c",
+          "india_relative_humidity_pct",
+          "india_precip_mm",
+          "india_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Central_African_Republic",
+        "coffee_regions": ["Western CAR", "Ombella-Mpoko", "Lobaye"],
+        "parameter_prefix": "car",
+        "parameters": [
+          "car_temp_mean_c",
+          "car_temp_max_c",
+          "car_temp_min_c",
+          "car_relative_humidity_pct",
+          "car_precip_mm",
+          "car_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Guatemala",
+        "coffee_regions": ["Antigua", "Huehuetenango", "Atitlan", "Coban", "Fraijanes"],
+        "parameter_prefix": "guatemala",
+        "parameters": [
+          "guatemala_temp_mean_c",
+          "guatemala_temp_max_c",
+          "guatemala_temp_min_c",
+          "guatemala_relative_humidity_pct",
+          "guatemala_precip_mm",
+          "guatemala_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Guinea",
+        "coffee_regions": ["Kindia", "Mamou", "Nzerekore", "Fria"],
+        "parameter_prefix": "guinea",
+        "parameters": [
+          "guinea_temp_mean_c",
+          "guinea_temp_max_c",
+          "guinea_temp_min_c",
+          "guinea_relative_humidity_pct",
+          "guinea_precip_mm",
+          "guinea_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Mexico",
+        "coffee_regions": ["Chiapas", "Veracruz", "Oaxaca", "Puebla"],
+        "parameter_prefix": "mexico",
+        "parameters": [
+          "mexico_temp_mean_c",
+          "mexico_temp_max_c",
+          "mexico_temp_min_c",
+          "mexico_relative_humidity_pct",
+          "mexico_precip_mm",
+          "mexico_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Laos",
+        "coffee_regions": ["Bolaven Plateau", "Champasak", "Saravane", "Sekong"],
+        "parameter_prefix": "laos",
+        "parameters": [
+          "laos_temp_mean_c",
+          "laos_temp_max_c",
+          "laos_temp_min_c",
+          "laos_relative_humidity_pct",
+          "laos_precip_mm",
+          "laos_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "Nicaragua",
+        "coffee_regions": ["Jinotega", "Matagalpa", "Nueva Segovia", "Madriz"],
+        "parameter_prefix": "nicaragua",
+        "parameters": [
+          "nicaragua_temp_mean_c",
+          "nicaragua_temp_max_c",
+          "nicaragua_temp_min_c",
+          "nicaragua_relative_humidity_pct",
+          "nicaragua_precip_mm",
+          "nicaragua_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "country": "China",
+        "coffee_regions": ["Yunnan", "Pu'er", "Baoshan", "Dehong"],
+        "parameter_prefix": "china",
+        "parameters": [
+          "china_temp_mean_c",
+          "china_temp_max_c",
+          "china_temp_min_c",
+          "china_relative_humidity_pct",
+          "china_precip_mm",
+          "china_soil_moisture"
+        ],
+        "data_link": "https://cds.climate.copernicus.eu/"
+      }
+    ]
+  },
+  "supply_features": {
+    "primary_source": "USDA Foreign Agricultural Service Production, Supply and Distribution Online",
+    "base_data_link": "https://apps.fas.usda.gov/psdonline/",
+    "long_run_production_source": "FAOSTAT via Our World in Data",
+    "long_run_production_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true",
+    "countries": [
+      {
+        "country": "Vietnam",
+        "parameter_prefix": "vietnam",
+        "parameters": [
+          "vietnam_coffee_production_1000_bags",
+          "vietnam_coffee_exports_1000_bags",
+          "vietnam_ending_stocks_1000_bags",
+          "vietnam_domestic_consumption_1000_bags",
+          "vietnam_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Indonesia",
+        "parameter_prefix": "indonesia",
+        "parameters": [
+          "indonesia_coffee_production_1000_bags",
+          "indonesia_coffee_exports_1000_bags",
+          "indonesia_ending_stocks_1000_bags",
+          "indonesia_domestic_consumption_1000_bags",
+          "indonesia_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Colombia",
+        "parameter_prefix": "colombia",
+        "parameters": [
+          "colombia_coffee_production_1000_bags",
+          "colombia_coffee_exports_1000_bags",
+          "colombia_ending_stocks_1000_bags",
+          "colombia_domestic_consumption_1000_bags",
+          "colombia_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Honduras",
+        "parameter_prefix": "honduras",
+        "parameters": [
+          "honduras_coffee_production_1000_bags",
+          "honduras_coffee_exports_1000_bags",
+          "honduras_ending_stocks_1000_bags",
+          "honduras_domestic_consumption_1000_bags",
+          "honduras_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Uganda",
+        "parameter_prefix": "uganda",
+        "parameters": [
+          "uganda_coffee_production_1000_bags",
+          "uganda_coffee_exports_1000_bags",
+          "uganda_ending_stocks_1000_bags",
+          "uganda_domestic_consumption_1000_bags",
+          "uganda_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Peru",
+        "parameter_prefix": "peru",
+        "parameters": [
+          "peru_coffee_production_1000_bags",
+          "peru_coffee_exports_1000_bags",
+          "peru_ending_stocks_1000_bags",
+          "peru_domestic_consumption_1000_bags",
+          "peru_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "India",
+        "parameter_prefix": "india",
+        "parameters": [
+          "india_coffee_production_1000_bags",
+          "india_coffee_exports_1000_bags",
+          "india_ending_stocks_1000_bags",
+          "india_domestic_consumption_1000_bags",
+          "india_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Central_African_Republic",
+        "parameter_prefix": "car",
+        "parameters": [
+          "car_coffee_production_1000_bags",
+          "car_coffee_exports_1000_bags",
+          "car_ending_stocks_1000_bags",
+          "car_domestic_consumption_1000_bags",
+          "car_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Guatemala",
+        "parameter_prefix": "guatemala",
+        "parameters": [
+          "guatemala_coffee_production_1000_bags",
+          "guatemala_coffee_exports_1000_bags",
+          "guatemala_ending_stocks_1000_bags",
+          "guatemala_domestic_consumption_1000_bags",
+          "guatemala_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Guinea",
+        "parameter_prefix": "guinea",
+        "parameters": [
+          "guinea_coffee_production_1000_bags",
+          "guinea_coffee_exports_1000_bags",
+          "guinea_ending_stocks_1000_bags",
+          "guinea_domestic_consumption_1000_bags",
+          "guinea_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Mexico",
+        "parameter_prefix": "mexico",
+        "parameters": [
+          "mexico_coffee_production_1000_bags",
+          "mexico_coffee_exports_1000_bags",
+          "mexico_ending_stocks_1000_bags",
+          "mexico_domestic_consumption_1000_bags",
+          "mexico_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Laos",
+        "parameter_prefix": "laos",
+        "parameters": [
+          "laos_coffee_production_1000_bags",
+          "laos_coffee_exports_1000_bags",
+          "laos_ending_stocks_1000_bags",
+          "laos_domestic_consumption_1000_bags",
+          "laos_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "Nicaragua",
+        "parameter_prefix": "nicaragua",
+        "parameters": [
+          "nicaragua_coffee_production_1000_bags",
+          "nicaragua_coffee_exports_1000_bags",
+          "nicaragua_ending_stocks_1000_bags",
+          "nicaragua_domestic_consumption_1000_bags",
+          "nicaragua_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      },
+      {
+        "country": "China",
+        "parameter_prefix": "china",
+        "parameters": [
+          "china_coffee_production_1000_bags",
+          "china_coffee_exports_1000_bags",
+          "china_ending_stocks_1000_bags",
+          "china_domestic_consumption_1000_bags",
+          "china_coffee_production_tonnes"
+        ],
+        "usda_data_link": "https://apps.fas.usda.gov/psdonline/",
+        "faostat_data_link": "https://ourworldindata.org/grapher/coffee-bean-production.csv?v=1&csvType=full&useColumnShortNames=true"
+      }
+    ]
+  },
+  "macro_and_financial_features": [
+    {
+      "parameter_name": "usd_index_dxy",
+      "description": "ICE U.S. Dollar Index",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://www.marketwatch.com/investing/index/dxy/download-data"
+    },
+    {
+      "parameter_name": "us_fed_funds_rate_pct",
+      "description": "U.S. federal funds rate",
+      "frequency": "monthly",
+      "data_link": "https://fred.stlouisfed.org/series/FEDFUNDS"
+    },
+    {
+      "parameter_name": "vietnam_policy_rate_pct",
+      "description": "State Bank of Vietnam policy or refinancing rate",
+      "frequency": "monthly",
+      "data_link": "https://www.sbv.gov.vn/en/"
+    },
+    {
+      "parameter_name": "indonesia_policy_rate_pct",
+      "description": "Bank Indonesia policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bi.go.id/en/"
+    },
+    {
+      "parameter_name": "colombia_policy_rate_pct",
+      "description": "Banco de la Republica policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.banrep.gov.co/en"
+    },
+    {
+      "parameter_name": "honduras_policy_rate_pct",
+      "description": "Banco Central de Honduras monetary policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bch.hn/"
+    },
+    {
+      "parameter_name": "uganda_policy_rate_pct",
+      "description": "Bank of Uganda central bank rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bou.or.ug/"
+    },
+    {
+      "parameter_name": "peru_policy_rate_pct",
+      "description": "Banco Central de Reserva del Peru reference rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bcrp.gob.pe/"
+    },
+    {
+      "parameter_name": "india_policy_rate_pct",
+      "description": "Reserve Bank of India repo rate",
+      "frequency": "monthly",
+      "data_link": "https://www.rbi.org.in/"
+    },
+    {
+      "parameter_name": "car_policy_rate_pct",
+      "description": "Bank of Central African States policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.beac.int/"
+    },
+    {
+      "parameter_name": "guatemala_policy_rate_pct",
+      "description": "Banco de Guatemala monetary policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.banguat.gob.gt/"
+    },
+    {
+      "parameter_name": "guinea_policy_rate_pct",
+      "description": "Banque Centrale de la Republique de Guinee policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bcrg-guinee.org/"
+    },
+    {
+      "parameter_name": "mexico_policy_rate_pct",
+      "description": "Banco de Mexico target overnight rate",
+      "frequency": "monthly",
+      "data_link": "https://www.banxico.org.mx/"
+    },
+    {
+      "parameter_name": "laos_policy_rate_pct",
+      "description": "Bank of the Lao PDR policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bol.gov.la/en/"
+    },
+    {
+      "parameter_name": "nicaragua_policy_rate_pct",
+      "description": "Banco Central de Nicaragua monetary policy rate",
+      "frequency": "monthly",
+      "data_link": "https://www.bcn.gob.ni/"
+    },
+    {
+      "parameter_name": "china_policy_rate_pct",
+      "description": "People's Bank of China loan prime rate or medium-term lending facility rate",
+      "frequency": "monthly",
+      "data_link": "https://www.pbc.gov.cn/en/"
+    },
+    {
+      "parameter_name": "vietnam_usd_exchange_rate",
+      "description": "Vietnamese dong to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXVZUS"
+    },
+    {
+      "parameter_name": "indonesia_usd_exchange_rate",
+      "description": "Indonesian rupiah to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXIDUS"
+    },
+    {
+      "parameter_name": "colombia_usd_exchange_rate",
+      "description": "Colombian peso to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXCOUS"
+    },
+    {
+      "parameter_name": "honduras_usd_exchange_rate",
+      "description": "Honduran lempira to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXHNUS"
+    },
+    {
+      "parameter_name": "uganda_usd_exchange_rate",
+      "description": "Ugandan shilling to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXUGUS"
+    },
+    {
+      "parameter_name": "peru_usd_exchange_rate",
+      "description": "Peruvian sol to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXPEUS"
+    },
+    {
+      "parameter_name": "india_usd_exchange_rate",
+      "description": "Indian rupee to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXINUS"
+    },
+    {
+      "parameter_name": "car_usd_exchange_rate",
+      "description": "Central African CFA franc to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXMXUS"
+    },
+    {
+      "parameter_name": "guatemala_usd_exchange_rate",
+      "description": "Guatemalan quetzal to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXGTUS"
+    },
+    {
+      "parameter_name": "guinea_usd_exchange_rate",
+      "description": "Guinean franc to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXGNUS"
+    },
+    {
+      "parameter_name": "mexico_usd_exchange_rate",
+      "description": "Mexican peso to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXMXUS"
+    },
+    {
+      "parameter_name": "laos_usd_exchange_rate",
+      "description": "Lao kip to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXLAUS"
+    },
+    {
+      "parameter_name": "nicaragua_usd_exchange_rate",
+      "description": "Nicaraguan cordoba to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXNIUS"
+    },
+    {
+      "parameter_name": "china_usd_exchange_rate",
+      "description": "Chinese yuan to U.S. dollar exchange rate",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://fred.stlouisfed.org/series/DEXCHUS"
+    }
+  ],
+  "transport_features": [
+    {
+      "parameter_name": "world_container_freight_index",
+      "description": "Drewry World Container Index",
+      "frequency": "weekly_or_monthly",
+      "data_link": "https://www.drewry.co.uk/research-products/maritime-research-advisory/world-container-index-assessed-by-drewry"
+    },
+    {
+      "parameter_name": "baltic_dry_index",
+      "description": "Baltic Dry Index for dry-bulk shipping costs",
+      "frequency": "daily_or_monthly",
+      "data_link": "https://www.balticexchange.com/"
+    },
+    {
+      "parameter_name": "world_port_calls",
+      "description": "Global or country-level port calls",
+      "frequency": "quarterly_or_annual",
+      "data_link": "https://data360.worldbank.org/en/dataset/UNCTAD_MT"
+    },
+    {
+      "parameter_name": "port_waiting_time_days",
+      "description": "Average vessel waiting time in port",
+      "frequency": "quarterly_or_annual",
+      "data_link": "https://data360.worldbank.org/en/dataset/UNCTAD_MT"
+    }
+  ],
+  "recommended_derived_features": [
+    {
+      "parameter_name": "coffee_price_lag_1m",
+      "description": "Coffee price lagged by one month"
+    },
+    {
+      "parameter_name": "coffee_price_lag_3m",
+      "description": "Coffee price lagged by three months"
+    },
+    {
+      "parameter_name": "coffee_price_lag_6m",
+      "description": "Coffee price lagged by six months"
+    },
+    {
+      "parameter_name": "coffee_price_lag_12m",
+      "description": "Coffee price lagged by twelve months"
+    },
+    {
+      "parameter_name": "temp_anomaly_3m",
+      "description": "Three-month rolling temperature anomaly versus 1991-2020 baseline"
+    },
+    {
+      "parameter_name": "humidity_anomaly_3m",
+      "description": "Three-month rolling humidity anomaly versus 1991-2020 baseline"
+    },
+    {
+      "parameter_name": "precipitation_anomaly_3m",
+      "description": "Three-month rolling precipitation anomaly versus 1991-2020 baseline"
+    },
+    {
+      "parameter_name": "production_yoy_change",
+      "description": "Year-over-year percentage change in coffee production"
+    },
+    {
+      "parameter_name": "production_vs_5yr_avg",
+      "description": "Production divided by its five-year average"
+    },
+    {
+      "parameter_name": "export_yoy_change",
+      "description": "Year-over-year percentage change in coffee exports"
+    },
+    {
+      "parameter_name": "stock_to_use_ratio",
+      "description": "Ending stocks divided by domestic consumption or total use"
+    },
+    {
+      "parameter_name": "world_consumption_yoy_change",
+      "description": "Year-over-year percentage change in world coffee consumption"
+    },
+    {
+      "parameter_name": "supply_demand_balance",
+      "description": "World production minus world consumption"
+    },
+    {
+      "parameter_name": "dxy_lag_1m",
+      "description": "U.S. Dollar Index lagged by one month"
+    },
+    {
+      "parameter_name": "freight_index_lag_1m",
+      "description": "Container or dry-bulk freight index lagged by one month"
+    },
+    {
+      "parameter_name": "policy_rate_lag_1m",
+      "description": "Producer-country policy rate lagged by one month"
+    }
+  ]
+}
+
