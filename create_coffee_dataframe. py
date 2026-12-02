@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""
+Create a cleaned pandas DataFrame from the CSV output of extract_coffee_data.py.
+
+Usage:
+    python create_coffee_dataframe.py coffee_data_output
+    python create_coffee_dataframe.py coffee_data_output --output-dir cleaned_coffee_data
+    python create_coffee_dataframe.py coffee_data_output --excel
+
+The script reads CSV files from an input file or directory, combines them,
+removes empty rows/columns and duplicate rows, and drops rows with missing
+values in the required columns when those columns are present.
+"""
+
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+import sys
+
+import pandas as pd
+
+
+REQUIRED_COLUMNS = ("parameter_name", "date", "value")
+
+
+def read_csv_files(source: Path) -> pd.DataFrame:
+    """Read one CSV file or combine all CSV files found under a directory."""
+    if source.is_file():
+        files = [source] if source.suffix.lower() == ".csv" else []
+    elif source.is_dir():
+        files = sorted(source.rglob("*.csv"))
+    else:
+        files = []
+
+    if not files:
+        raise FileNotFoundError(f"No CSV files found at: {source}")
+
+    frames = []
+    for csv_path in files:
+        try:
+            frame = pd.read_csv(csv_path)
+            if not frame.empty or len(frame.columns) > 0:
+                frame["source_file"] = csv_path.name
+                frames.append(frame)
+            print(f"Read: {csv_path}")
+        except pd.errors.EmptyDataError:
+            print(f"Skipped empty CSV: {csv_path}", file=sys.stderr)
+
+    if not frames:
+        raise ValueError("The CSV files were empty or contained no readable data.")
+
+    return pd.concat(frames, ignore_index=True, sort=False)
+
+
+def clean_dataframe(df: pd.DataFrame) -> pd.DataFrame:
+    """Normalize column names and remove null, empty, and duplicate records."""
+    df = df.copy()
+
+    # Normalize headers and treat whitespace-only strings as missing.
+    df.columns = [str(column).strip() for column in df.columns]
+    df = df.loc[:, ~df.columns.duplicated()]
+    df = df.replace(r"^\s*$", pd.NA, regex=True)
+
+    # Remove completely empty rows and columns.
+    df = df.dropna(axis=0, how="all")
+    df = df.dropna(axis=1, how="all")
+
+    # Parse common date columns without forcing unrelated text columns to dates.
+    for column in df.columns:
+        if column.lower() in {"date", "datetime", "timestamp"}:
+            parsed = pd.to_datetime(df[column], errors="coerce", utc=True)
+            # Keep original values if parsing would turn every non-null value invalid.
+            if parsed.notna().any():
+                df[column] = parsed
+
+    # Convert the common numeric value field when present.
+    if "value" in df.columns:
+        df["value"] = pd.to_numeric(df["value"], errors="coerce")
+
+    # Drop rows missing essential fields, but only when those fields exist.
+    required_present = [col for col in REQUIRED_COLUMNS if col in df.columns]
+    if required_present:
+        df = df.dropna(subset=required_present)
+
+    # Remove duplicate observations.
+    df = df.drop_duplicates()
+
+    # Sort time-series rows when the relevant columns exist.
+    sort_columns = [col for col in ("parameter_name", "date") if col in df.columns]
+    if sort_columns:
+        df = df.sort_values(sort_columns, kind="stable")
+
+    return df.reset_index(drop=True)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Build and clean a pandas DataFrame from extracted coffee CSV data."
+    )
+    parser.add_argument(
+        "input",
+        type=Path,
+        help="CSV file or directory containing CSV files from the extraction step.",
+    )
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=Path("cleaned_coffee_data"),
+        help="Directory for cleaned output files (default: cleaned_coffee_data).",
+    )
+    parser.add_argument(
+        "--excel",
+        action="store_true",
+        help="Also write an Excel .xlsx file.",
+    )
+    args = parser.parse_args()
+
+    raw_df = read_csv_files(args.input)
+    cleaned_df = clean_dataframe(raw_df)
+
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    csv_output = args.output_dir / "coffee_data_cleaned.csv"
+    pickle_output = args.output_dir / "coffee_data_cleaned.pkl"
+
+    cleaned_df.to_csv(csv_output, index=False)
+    cleaned_df.to_pickle(pickle_output)
+
+    print(f"\nRows before cleaning: {len(raw_df):,}")
+    print(f"Rows after cleaning:  {len(cleaned_df):,}")
+    print(f"Columns after cleaning: {len(cleaned_df.columns):,}")
+    print(f"Saved CSV:    {csv_output}")
+    print(f"Saved pickle: {pickle_output}")
+
+    if args.excel:
+        excel_output = args.output_dir / "coffee_data_cleaned.xlsx"
+        cleaned_df.to_excel(excel_output, index=False)
+        print(f"Saved Excel:  {excel_output}")
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
