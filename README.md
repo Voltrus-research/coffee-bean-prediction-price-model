@@ -1,5 +1,7 @@
 # coffee-bean-prediction-price-model
 Using data about temperature, humidity, and global supply of coffee from public domain I created a algorithm using gradient boosting.
+MVP of the project includes only handful of parameters like:
+- 
 
 Data used in the process of making prediction model includes:
 - Temperature
