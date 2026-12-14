@@ -1,29 +1,10 @@
-# coffee-bean-prediction-price-model
-Using data about temperature, humidity, and global supply of coffee from public domain I created a algorithm using gradient boosting.
--
+## Results — 2025 out-of-sample forecast
 
-Data used in the process of making prediction model includes:
-- Temperature
-- Humidity
-- Precipitation
-- Production by country
-- Harvested area and yield
-- Export Volume
-- Ending stocks
-- Consumption Growth
-- Global Production vs Global Consumption
-- Coffee consumed in the world in thousands of tons
-- Interest rates
-- DXY
-- Drewry World Container Index for container freight
-- Baltic Dry Index for dry-bulk shipping
-- World Bank commodity Pink Sheet freight-rate series
+![Coffee C 2025 forecast vs actual](coffee_mvp_2025.png)
 
-#install dependencies:
+| Model | MAPE (2025) |
+|---|---|
+| Naive (last month's price) | **9.91%** |
+| ARIMA(1,1,1) | 15.06% |
 
-
-#download data:
-
-
-#clean data: 
-
+**Finding:** The naive baseline outperforms ARIMA. The ADF test (p = 0.803 on price, p = 0.000 on returns) shows the price series is non-stationary — a near-random walk — so last month's price is a strong predictor. Beating it requires supply-side information (weather, exports, freight), which is the next step (ARIMAX)
